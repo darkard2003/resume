@@ -48,21 +48,29 @@
   )
 )
 
-// The centered header component
+// The header component
 #let header(name, contacts) = {
-  align(center)[
-    #text(name, size: 24pt, weight: "bold")
-    #v(0.5em)
-    #text(size: 9pt, fill: secondary_color)[
-      #link("mailto:" + contacts.email)[#fontawesome.fa-envelope() #contacts.email]
-      #h(1em)
-      #link("tel:" + contacts.phone)[#fontawesome.fa-phone() #contacts.phone]
-      #h(1em)
-      #link(contacts.linkedin.url)[#fontawesome.fa-linkedin() #contacts.linkedin.handle]
-      #h(1em)
-      #link(contacts.github.url)[#fontawesome.fa-github() #contacts.github.handle]
+  grid(
+    columns: (auto, 1fr, auto),
+    column-gutter: 1.5em,
+    // align: center + horizon,
+    align: left + horizon,
+    image("images/profile.jpg", width: 2cm),
+    text(name, size: 20pt, weight: "bold"),
+    align(left)[
+      #text(size: 9pt, fill: secondary_color)[
+        #stack(
+          dir: ttb,
+          spacing: 0.4em,
+          link("mailto:" + contacts.email)[#fontawesome.fa-envelope() #contacts.email],
+          link("tel:" + contacts.phone)[#fontawesome.fa-phone()  #contacts.phone],
+          link(contacts.linkedin.url)[#fontawesome.fa-linkedin()  #contacts.linkedin.handle],
+          link(contacts.github.url)[#fontawesome.fa-github() #contacts.github.handle],
+          link(contacts.portfolio.url)[#fontawesome.fa-globe()  #contacts.portfolio.handle]
+        )
+      ]
     ]
-  ]
+  )
   v(1.5em)
   line(length: 100%, stroke: 0.5pt)
 }
@@ -71,10 +79,10 @@
 #let experience_entry(data) = block(below: 1.2em, {
   grid(
     columns: (1fr, auto),
-    text(data.title, size: 11pt, weight: "bold"),
+    text(data.company, size: 11pt, weight: "bold"),
     text(data.start_date + " - " + data.end_date, size: 9pt, fill: secondary_color),
   )
-  text(data.company, size: 10pt, style: "italic", fill: secondary_color)
+  text(data.title, size: 10pt, style: "italic", fill: secondary_color)
   v(0.5em)
   pills(data.technologies)
   v(0.6em)

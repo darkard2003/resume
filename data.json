@@ -10,6 +10,10 @@
     "github": {
       "handle": "darkard2003",
       "url": "https://github.com/darkard2003"
+    },
+    "portfolio": {
+      "handle": "kaushikchowdhury.dev",
+      "url": "https://kaushikchowdhury.dev"
     }
   },
   "summary": "Highly motivated developer with 2+ years of experience in creating robust mobile applications with Flutter and Dart. Proficient in back-end development with Go, designing and implementing scalable services and APIs. Seeking to leverage technical skills and a passion for innovation in a challenging software development role.",
@@ -165,7 +169,7 @@
       "degree": "B.Tech in Computer Science & Engineering",
       "start_date": "2022",
       "end_date": "2026",
-      "marks": 8.3,
+      "marks": 8.46,
       "marks_type": "CGPA"
     },
     {
@@ -173,7 +177,7 @@
       "degree": "High School (PCM-CS)",
       "start_date": "2019",
       "end_date": "2021",
-      "marks": 80.14,
+      "marks": 81.4,
       "marks_type": "Percentage"
     }
   ],
