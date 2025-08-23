@@ -11,7 +11,7 @@
 #let setup(doc) = {
   set text(font: "Noto Sans", size: 9.5pt, fill: primary_color)
   set par(justify: true, leading: 0.6em, first-line-indent: 0pt)
-  set page(paper: "a4", margin: (x: 2cm, y: 2cm))
+  set page(paper: "a4", margin: (x: 1.5cm, y: 1cm))
   doc
 }
 
@@ -71,8 +71,7 @@
       ]
     ]
   )
-  v(1.5em)
-  line(length: 100%, stroke: 0.5pt)
+  line(length: 100%, stroke:1pt)
 }
 
 // Component for a single experience entry
@@ -100,10 +99,8 @@
       #fontawesome.fa-link(fill: secondary_color)
       #text(data.title, size: 11pt, weight: "bold"),
     ],
+    pills(data.technologies)
   )
-  v(0.5em)
-  pills(data.technologies)
-  v(0.6em)
   data.description
 })
 
@@ -147,7 +144,6 @@
 
 #let show_resume(data) = {
   header(data.name, data.contacts)
-  v(1.5em)
 
   section_title("Summary")
   data.summary
@@ -157,9 +153,10 @@
     experience_entry(exp)
   }
 
-  pagebreak()
   section_title("Skills")
   skills_section(data.skills)
+
+  pagebreak()
 
   section_title("Projects")
   for p in data.projects {

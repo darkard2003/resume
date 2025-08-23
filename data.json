@@ -22,7 +22,7 @@
       "title": "Flutter Developer",
       "company": "Metarizz",
       "start_date": "Feb 2025",
-      "end_date": "Present",
+      "end_date": "Aug 2025",
       "technologies": [
         "WEB3",
         "MVVM",
@@ -43,7 +43,7 @@
       "title": "Flutter Developer",
       "company": "Freelance",
       "start_date": "Nov 2024",
-      "end_date": "Feb 2025",
+      "end_date": "Jan 2025",
       "technologies": [
         "Flutter",
         "Dart",
@@ -57,8 +57,8 @@
     {
       "title": "Flutter Developer",
       "company": "Metarizz",
-      "start_date": "Jan 2023",
-      "end_date": "Oct 2023",
+      "start_date": "Jan 2024",
+      "end_date": "Oct 2024",
       "technologies": [
         "Flutter",
         "Dart",
@@ -85,7 +85,8 @@
       "Java",
       "JavaScript",
       "TypeScript",
-      "PL/SQL"
+      "PL/SQL",
+      "Lua"
     ],
     "frameworks": [
       "Flutter",
@@ -104,6 +105,28 @@
   },
   "projects": [
     {
+      "title": "Portfolio",
+      "technologies": [
+        "GoLang",
+        "Gin",
+        "Html",
+        "CSS",
+        "JavaScript",
+        "PicoCSS"
+      ],
+      "url": "https://github.com/darkard2003/resume.git",
+      "description": "Portfolio Website Code."
+    },
+    {
+      "title": "Resume",
+      "url": "https://github.com/darkard2003/resume.git",
+      "technologies": [
+        "Typst",
+        "Json"
+      ],
+      "description": "Typst template code for this resume."
+    },
+    {
       "title": "Wormhole",
       "technologies": [
         "GoLang",
@@ -115,22 +138,60 @@
     },
     {
       "title": "BlueConnect",
+      "url": "https://github.com/darkard2003/blue_connect.git",
       "technologies": [
         "Flutter",
         "Dart",
-        "IoT"
-      ],
-      "url": "https://github.com/darkard2003/blue_connect.git",
-      "description": "A controller and serial terminal for bluetooth communication with IoT devices like ESP32."
-    },
-    {
-      "title": "BlueSpeedControl",
-      "technologies": [
+        "IoT",
         "Arduino",
         "C++"
       ],
+      "description": "A controller and serial terminal for bluetooth communication with IoT devices like ESP32."
+    },
+    {
+      "title": "BlueSpeecControl",
       "url": "https://github.com/darkard2003/blueSpeedControl.git",
-      "description": "Embedded firmware for a Bluetooth-controlled car using ESP32."
+      "technologies": [
+        "C++",
+        "Arduino",
+        "ESP32",
+        "BluetoothSerial"
+      ],
+      "description": "Firmware for ESP32 to control speed of a motor, and communicate with BlueConnect."
+    },
+    {
+      "title": "Arch Config",
+      "technologies": [
+        "ShellScript",
+        "Bash",
+        "Lua",
+        "Config",
+        "Python",
+        "Linux",
+        "Arch"
+      ],
+      "url": "https://github.com/darkard2003/arch-config.git",
+      "description": "A collection of scripts to configure Arch Linux."
+    },
+    {
+      "title": "Eentrack",
+      "technologies": [
+        "Flutter",
+        "Firebase",
+        "QR"
+      ],
+      "url": "https://github.com/statuscode-418/EenTrack",
+      "description": "A QR-based crowd management application for events."
+    },
+    {
+      "title": "easyMail",
+      "url": "https://github.com/darkard2003/easyMail.git",
+      "technologies": [
+        "SMTP",
+        "GoLang",
+        "MultiPart Mail"
+      ],
+      "description": "A simple smtp library written in GoLang."
     },
     {
       "title": "Better Scanner",
@@ -153,14 +214,43 @@
       "description": "A cross-platform note-taking app for Android and Web with hidden folders and encryption."
     },
     {
-      "title": "Eentrack",
+      "title": "cubeXtimer",
+      "url": "https://github.com/darkard2003/cube_x_timer.git",
       "technologies": [
         "Flutter",
-        "Firebase",
-        "QR"
+        "Dart"
       ],
-      "url": "https://github.com/statuscode-418/EenTrack",
-      "description": "A QR-based crowd management application for events."
+      "description": "A Simple Lightweight Timer for cube solvers."
+    },
+    {
+      "title": "PDF Handeler GUI",
+      "url": "https://github.com/darkard2003/PDFHandelerGUI.git",
+      "technologies": [
+        "Python",
+        "Tkinter",
+        "PyPDF2",
+        "Ghostscript"
+      ],
+      "description": "A GUI for PDF manipulation."
+    },
+    {
+      "title": "TermSearch",
+      "url": "https://github.com/darkard2003/TermSearchCPP.git",
+      "technologies": [
+        "C++",
+        "CLI"
+      ],
+      "description": "A CLI tool to that searches anything in your favourite search engine directly from your terminal."
+    },
+    {
+      "title": "XCRYPT",
+      "url": "https://github.com/darkard2003/XCRYPT.git",
+      "technologies": [
+        "Python",
+        "QT5",
+        "Cryptography"
+      ],
+      "description": "A Cross-Platform GUI for encryption and decryption of files."
     }
   ],
   "education": [
