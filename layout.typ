@@ -51,11 +51,10 @@
 // The header component
 #let header(name, contacts) = {
   grid(
-    columns: (auto, 1fr, auto),
+    columns: (1fr, auto),
     column-gutter: 1.5em,
     // align: center + horizon,
     align: left + horizon,
-    image("images/profile.jpg", width: 2cm),
     text(name, size: 20pt, weight: "bold"),
     align(left)[
       #text(size: 9pt, fill: secondary_color)[
