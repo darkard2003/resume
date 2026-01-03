@@ -27,12 +27,13 @@
         "WEB3",
         "MVVM",
         "Flutter",
-        "Dart",
         "Firebase",
+        "Firebase Functions",
         "TypeScript",
         "CI/CD"
       ],
       "accomplishments": [
+        "Re-joined the team to spearhead the integration of decentralized Web3 authentication, enhancing security for user wallets.",
         "Engineered pixel-perfect, cross-platform UIs and integrated decentralized Web3 authentication to enhance security.",
         "Architected a scalable state management system using Provider and the MVVM pattern for predictable app behavior.",
         "Developed and deployed serverless backends and custom authentication using TypeScript-based Firebase Cloud Functions.",
@@ -40,18 +41,23 @@
       ]
     },
     {
-      "title": "Flutter Developer",
+      "title": "FullStack Engineer",
       "company": "Freelance",
       "start_date": "Nov 2024",
       "end_date": "Jan 2025",
       "technologies": [
-        "Flutter",
-        "Dart",
-        "Firebase"
+        "Go",
+        "Gin",
+        "Terraform",
+        "AWS (EC2, ElastiCache, Cognito)",
+        "Redis",
+        "Flutter"
       ],
       "accomplishments": [
-        "Delivered intuitive and responsive user interfaces for Android and iOS clients, ensuring a seamless experience across devices.",
-        "Leveraged Firebase (Firestore, Authentication) to enable real-time data synchronization and secure user access."
+        "Architected a scalable social media backend using *Go (Gin)*, integrating *Redis* (AWS ElastiCache) for high-throughput caching and session management.",
+        "Provisioned immutable cloud infrastructure on *AWS EC2* using *Terraform (IaC)*, ensuring reproducible and secure deployment environments.",
+        "Implemented secure authentication and authorization flows using AWS *Cognito* services and JWT middleware in Go.",
+        "Delivered the client-side mobile application using Flutter, ensuring real-time data synchronization with the Go backend."
       ]
     },
     {
@@ -79,12 +85,11 @@
   "skills": {
     "languages": [
       "Dart",
+      "Bash",
       "GoLang",
       "Python",
       "Kotlin",
       "Java",
-      "JavaScript",
-      "TypeScript",
       "PL/SQL",
       "Lua"
     ],
@@ -95,49 +100,51 @@
       "Android",
       "SpringBoot",
       "Arduino"
-    ],
-    "databases": [
-      "Firebase",
-      "MongoDB",
-      "PostgreSQL",
-      "MariaDB"
     ]
   },
+  "major_projects": [
+    {
+      "title": "Depression Detection via NLP (Final Year Capstone)",
+      "technologies": [
+        "Python",
+        "TensorFlow",
+        "Keras",
+        "Hyperband",
+        "Pandas"
+      ],
+      "url": "https://github.com/darkard2003/depression-detection",
+      "key_points": [
+        "Achieved *90% test accuracy* on 100k+ Reddit posts by integrating 5,000 TF-IDF features with NRCLex emotional dimensions.",
+        "Solved RAM constraints for large-scale text datasets by designing a custom *Sparse Data Generator* to stream CSR matrices.",
+        "Automated MLP architecture search using *Hyperband (Keras Tuner)*, optimizing layers/neurons for maximum recall."
+      ]
+    }
+  ],
   "projects": [
     {
       "title": "Portfolio",
       "technologies": [
         "GoLang",
-        "Gin",
-        "Html",
-        "CSS",
-        "JavaScript",
-        "PicoCSS"
+        "Templ",
+        "Tailwind",
+        "Htmx",
+        "Alpine.js"
       ],
       "url": "https://github.com/darkard2003/resume.git",
-      "description": "Portfolio Website Code."
+      "description": "High performance SSR web application using GoLang, Templ, Tailwind, Htmx. It uses Alpine.js Framework and View-Transition API for client side interactivity and animations."
     },
     {
-      "title": "Resume",
-      "url": "https://github.com/darkard2003/resume.git",
-      "technologies": [
-        "Typst",
-        "Json"
-      ],
-      "description": "Typst template code for this resume."
-    },
-    {
-      "title": "Wormhole",
+      "title": "Wormhole and Wormhole-cli",
       "technologies": [
         "GoLang",
         "MySQL",
         "Gin"
       ],
       "url": "https://github.com/darkard2003/wormhole",
-      "description": "Zero Knowledge, Self Hosted, Stack like file transfer between devices."
+      "description": "Zero Knowledge, Self Hosted, Stack like file transfer between devices with its accompanying client side cli."
     },
     {
-      "title": "BlueConnect",
+      "title": "BlueConnect and BlueSpeedControl",
       "url": "https://github.com/darkard2003/blue_connect.git",
       "technologies": [
         "Flutter",
@@ -146,18 +153,7 @@
         "Arduino",
         "C++"
       ],
-      "description": "A controller and serial terminal for bluetooth communication with IoT devices like ESP32."
-    },
-    {
-      "title": "BlueSpeecControl",
-      "url": "https://github.com/darkard2003/blueSpeedControl.git",
-      "technologies": [
-        "C++",
-        "Arduino",
-        "ESP32",
-        "BluetoothSerial"
-      ],
-      "description": "Firmware for ESP32 to control speed of a motor, and communicate with BlueConnect."
+      "description": "A controller and serial terminal for bluetooth communication with IoT devices like ESP32, with its firmware."
     },
     {
       "title": "Arch Config",
@@ -184,16 +180,6 @@
       "description": "A QR-based crowd management application for events."
     },
     {
-      "title": "easyMail",
-      "url": "https://github.com/darkard2003/easyMail.git",
-      "technologies": [
-        "SMTP",
-        "GoLang",
-        "MultiPart Mail"
-      ],
-      "description": "A simple smtp library written in GoLang."
-    },
-    {
       "title": "Better Scanner",
       "url": "https://github.com/darkard2003/better_scanner",
       "technologies": [
@@ -201,56 +187,6 @@
         "Dart"
       ],
       "description": "A better QR code scanner and generator."
-    },
-    {
-      "title": "darkXnotes",
-      "url": "https://github.com/darkard2003/darkXnotes.git",
-      "technologies": [
-        "Flutter",
-        "Dart",
-        "Flutter-Web",
-        "Firebase"
-      ],
-      "description": "A cross-platform note-taking app for Android and Web with hidden folders and encryption."
-    },
-    {
-      "title": "cubeXtimer",
-      "url": "https://github.com/darkard2003/cube_x_timer.git",
-      "technologies": [
-        "Flutter",
-        "Dart"
-      ],
-      "description": "A Simple Lightweight Timer for cube solvers."
-    },
-    {
-      "title": "PDF Handeler GUI",
-      "url": "https://github.com/darkard2003/PDFHandelerGUI.git",
-      "technologies": [
-        "Python",
-        "Tkinter",
-        "PyPDF2",
-        "Ghostscript"
-      ],
-      "description": "A GUI for PDF manipulation."
-    },
-    {
-      "title": "TermSearch",
-      "url": "https://github.com/darkard2003/TermSearchCPP.git",
-      "technologies": [
-        "C++",
-        "CLI"
-      ],
-      "description": "A CLI tool to that searches anything in your favourite search engine directly from your terminal."
-    },
-    {
-      "title": "XCRYPT",
-      "url": "https://github.com/darkard2003/XCRYPT.git",
-      "technologies": [
-        "Python",
-        "QT5",
-        "Cryptography"
-      ],
-      "description": "A Cross-Platform GUI for encryption and decryption of files."
     }
   ],
   "education": [
@@ -258,7 +194,7 @@
       "school": "Academy of Technology",
       "degree": "B.Tech in Computer Science & Engineering",
       "start_date": "2022",
-      "end_date": "2026",
+      "end_date": "Present",
       "marks": 8.46,
       "marks_type": "CGPA"
     },

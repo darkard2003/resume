@@ -1,0 +1,24 @@
+[debug] [2026-01-03T18:44:12.293Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:44:12.295Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:44:12.314Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:44:12.314Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:44:12.322Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:44:12.322Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:44:12.323Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:44:12.323Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:44:12.325Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:44:12.325Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:44:12.326Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:44:12.326Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:51:39.421Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:51:39.423Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:51:39.449Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:51:39.449Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:51:39.456Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:51:39.456Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:51:39.457Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:51:39.457Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:51:39.460Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:51:39.460Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)
+[debug] [2026-01-03T18:51:39.461Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T18:51:39.461Z] > authorizing via signed-in user (kaushikchowdhury231@gmail.com)

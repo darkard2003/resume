@@ -11,7 +11,14 @@
 #let setup(doc) = {
   set text(font: "Noto Sans", size: 9.5pt, fill: primary_color)
   set par(justify: true, leading: 0.6em, first-line-indent: 0pt)
-  set page(paper: "a4", margin: (x: 1.5cm, y: 1cm))
+  set page(
+    paper: "a4",
+    margin: (x: 1.5cm, y: 1cm),
+    footer: text(size: 8pt, fill: silver)[
+          Designed & Compiled with #text(fill: secondary_color, weight: "bold")[Typst]. 
+          Source code: #link("https://github.com/darkard2003/resume")[github.com/darkard2003/resume]
+        ]
+      )
   doc
 }
 
@@ -74,7 +81,6 @@
   line(length: 100%, stroke:1pt)
 }
 
-// Component for a single experience entry
 #let experience_entry(data) = block(below: 1.2em, {
   grid(
     columns: (1fr, auto),
@@ -82,26 +88,25 @@
     text(data.start_date + " - " + data.end_date, size: 9pt, fill: secondary_color),
   )
   text(data.title, size: 10pt, style: "italic", fill: secondary_color)
-  v(0.5em)
+  v(0.2em)
   pills(data.technologies)
-  v(0.6em)
-  for item in data.accomplishments {
-    [• #item]
-    v(0.2em)
-  }
+  v(0.4em)
+  list(indent: 8pt, body-indent: 5pt, spacing: 0.4em, ..data.accomplishments)
 })
 
-// Component for a single project entry
 #let project_entry(data) = block(below: 1.2em, {
-  grid(
-    columns: (1fr, auto),
+  stack(
+    dir: ttb,
+    spacing: 0.6em,
     link(data.url)[
       #fontawesome.fa-link(fill: secondary_color)
       #text(data.title, size: 11pt, weight: "bold"),
     ],
-    pills(data.technologies)
+    v(0.4em),
+    pills(data.technologies),  
+    v(0.4em),
+    data.description,
   )
-  data.description
 })
 
 // Component for a single education entry
@@ -133,8 +138,6 @@
     text(data.languages.join(", ")),
     text("Frameworks", weight: "bold"),
     text(data.frameworks.join(", ")),
-    text("Databases", weight: "bold"),
-    text(data.databases.join(", ")),
   )
 }
 
@@ -144,30 +147,34 @@
 
 #let show_resume(data) = {
   header(data.name, data.contacts)
+  grid(
+    columns: (1fr, 1fr),
+    gutter: 1.5em,
+    align: start,
+    [
+      #section_title("Experience")
+      #for exp in data.experiences {
+        experience_entry(exp)
+      }
+    ],
+    [
+      #section_title("Projects")
+      #for p in data.projects {
+        project_entry(p)
+      }
 
-  section_title("Summary")
-  data.summary
+      #section_title("Skills")
+      #skills_section(data.skills)
 
-  section_title("Experience")
-  for exp in data.experiences {
-    experience_entry(exp)
-  }
+      #section_title("Education")
+      #for e in data.education {
+        education_entry(e)
+      }
 
-  section_title("Skills")
-  skills_section(data.skills)
+      #section_title("Hobbies")
+      #list(..data.hobbies)
+    ]
+  )
 
-  pagebreak()
 
-  section_title("Projects")
-  for p in data.projects {
-    project_entry(p)
-  }
-
-  section_title("Education")
-  for e in data.education {
-    education_entry(e)
-  }
-
-  section_title("Hobbies")
-  list(..data.hobbies)
 }

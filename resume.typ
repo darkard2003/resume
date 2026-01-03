@@ -1,5 +1,4 @@
-// #import "data.typ": resume_data
-#import "layout.typ": show_resume, setup
+#import "layout_new.typ": show_resume, setup
 
 #let resume_data=json("data.json")
 
