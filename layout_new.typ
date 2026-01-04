@@ -12,10 +12,10 @@
   set page(
     paper: "a4", 
     margin: (x: 1.25cm, top: 0.75cm, bottom: 0.75cm),
-    footer: align(center + bottom, text(size: 7pt, fill: secondary_color)[
+    footer: text(size: 7pt, fill: secondary_color)[
       Designed & Compiled with #text(fill: secondary_color, weight: "bold")[Typst]. 
       Source code: #link("https://github.com/darkard2003/resume")[github.com/darkard2003/resume]
-    ])
+    ]
   )
   doc
 }
@@ -64,13 +64,15 @@
 }
 
 #let experience_entry(data) = block(below: 0.65em, breakable: false)[ 
+  #v(0.2em)
   #grid(
     columns: (1fr, auto),
     text(data.company, weight: "bold", size: 9.5pt),
     text(data.start_date + " – " + data.end_date, size: 8pt, fill: secondary_color)
   )
+  #v(-0.2em)
   #text(data.title, style: "italic", size: 9pt)
-  #v(0.2em)
+  #v(0.1em)
   #list(
     indent: 8pt,
     body-indent: 5pt,
@@ -134,32 +136,40 @@
   header(data.name, data.contacts)
   
   section_title("Technical Skills")
+  v(0.1em)
   text(size: 9pt)[
     *Languages:* #data.skills.languages.join(", ") \
     *Frameworks & Tools:* #data.skills.frameworks.join(", ") 
   ]
 
+  v(0.3em)
   section_title("Professional Experience")
+  v(0.1em)
   for exp in data.experiences {
     experience_entry(exp)
   }
 
+  v(0.3em)
   section_title("Key Projects")
-
-  
+  v(0.1em)
   for mp in data.major_projects {
       important_project(mp)
   }
-  
-  
   grid(
     columns: (1fr, 1fr),
     gutter: 1em, 
     ..data.projects.map(p => project_card(p)) 
   )
 
+  v(0.3em)
   section_title("Education")
+  v(0.1em)
   for edu in data.education {
     education_entry(edu)
   }
+
+  v(0.3em)
+  section_title("Hobbies & Interests")
+  v(0.1em)
+  text(data.hobbies.join(" • "), size: 9pt)
 }

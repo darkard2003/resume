@@ -22,7 +22,7 @@
       "title": "Flutter Developer",
       "company": "Metarizz",
       "start_date": "Feb 2025",
-      "end_date": "Aug 2025",
+      "end_date": "Present",
       "technologies": [
         "WEB3",
         "MVVM",
@@ -54,7 +54,7 @@
         "Flutter"
       ],
       "accomplishments": [
-        "Architected a scalable social media backend using *Go (Gin)*, integrating *Redis* (AWS ElastiCache) for high-throughput caching and session management.",
+        "Architected a scalable social media backend using *Go (Gin)*, integrating *Redis (AWS ElastiCache)* for high-throughput caching and session management.",
         "Provisioned immutable cloud infrastructure on *AWS EC2* using *Terraform (IaC)*, ensuring reproducible and secure deployment environments.",
         "Implemented secure authentication and authorization flows using AWS *Cognito* services and JWT middleware in Go.",
         "Delivered the client-side mobile application using Flutter, ensuring real-time data synchronization with the Go backend."
@@ -130,8 +130,8 @@
         "Htmx",
         "Alpine.js"
       ],
-      "url": "https://github.com/darkard2003/resume.git",
-      "description": "High performance SSR web application using GoLang, Templ, Tailwind, Htmx. It uses Alpine.js Framework and View-Transition API for client side interactivity and animations."
+      "url": "https://github.com/darkard2003/resume",
+      "description": "High performance SSR web application using GoLang, Templ, Tailwind, Htmx. It uses Alpine.js Framework and View-Transition API for client-side interactivity and animations."
     },
     {
       "title": "Wormhole and Wormhole-cli",
@@ -141,11 +141,11 @@
         "Gin"
       ],
       "url": "https://github.com/darkard2003/wormhole",
-      "description": "Zero Knowledge, Self Hosted, Stack like file transfer between devices with its accompanying client side cli."
+      "description": "Zero Knowledge, Self-hosted, Stack-like file transfer between devices with its accompanying client-side CLI."
     },
     {
       "title": "BlueConnect and BlueSpeedControl",
-      "url": "https://github.com/darkard2003/blue_connect.git",
+      "url": "https://github.com/darkard2003/blue_connect",
       "technologies": [
         "Flutter",
         "Dart",
@@ -166,7 +166,7 @@
         "Linux",
         "Arch"
       ],
-      "url": "https://github.com/darkard2003/arch-config.git",
+      "url": "https://github.com/darkard2003/arch-config",
       "description": "A collection of scripts to configure Arch Linux."
     },
     {
@@ -197,14 +197,6 @@
       "end_date": "Present",
       "marks": 8.46,
       "marks_type": "CGPA"
-    },
-    {
-      "school": "Pannalal Institution",
-      "degree": "High School (PCM-CS)",
-      "start_date": "2019",
-      "end_date": "2021",
-      "marks": 81.4,
-      "marks_type": "Percentage"
     }
   ],
   "hobbies": [
